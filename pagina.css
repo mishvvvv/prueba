@@ -1,9 +1,10 @@
 body{
-    background-color: rgb(242, 202, 241);
+    background-color: rgb(240, 213, 239);
     display: grid;
     grid-template-columns: 25% 25% 25% 25%;
-    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
     margin: 3%;
+    justify-content: center;
 }
 
 img{
@@ -12,18 +13,29 @@ img{
 } 
 
 nav{
+    padding: 2%;
     grid-column-start: 1;
     grid-column-end: 5;
     grid-row-start: 1;
-    grid-row-end: 3;
+    grid-row-end: 2;
+    justify-content: center;
 }
 
 header{
-    background-color: rgb(254, 183, 243);
+    background-color: rgb(245, 204, 239);
     grid-column-start: 1;
     grid-column-end: 5;
-    grid-row-start: 3;
-    grid-row-end: 5;
+    grid-row-start: 2;
+    grid-row-end: 4;
+}
+
+.espacio{
+    grid-column-start: 1;
+    grid-column-end: 5;
+    grid-row-start: 4;
+    grid-row-end: 6;
+    justify-content: center;
+    padding: 10%;
 }
 
 main{
@@ -31,6 +43,8 @@ main{
     grid-column-end: 5;
     grid-row-start: 6;
     grid-row-end: 7;
+    justify-content: center;
+    padding: 5%;
 }
 
 .bloque1{
@@ -38,6 +52,7 @@ main{
     grid-column-end: 3;
     grid-row-start: 7;
     grid-row-end: 9;
+    justify-content: center;
 }
 
 .bloque2{
@@ -45,13 +60,16 @@ main{
     grid-column-end: 5;
     grid-row-start: 7;
     grid-row-end: 9;
+    justify-content: center;
 }
 
 
 footer{
-    grid-column-start: 3;
+    background-color: rgb(232, 202, 238);
+    grid-column-start: 1;
     grid-column-end: 5;
-    grid-row-start: 10;
+    grid-row-start: 9;
     grid-row-end: 11;
     margin: 10%;
+    padding: 10%;
 }
